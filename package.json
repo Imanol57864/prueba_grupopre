@@ -1,0 +1,13 @@
+{
+  "name": "category-tree",
+  "version": "1.0.0",
+  "description": "Backend domain module for hierarchical categories",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "test:coverage": "node --experimental-test-coverage --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
