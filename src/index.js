@@ -1,5 +1,5 @@
 
-export { getActiveLeafPaths } from "./services/getActiveLeafPaths.js";
+export { getActiveLeafPaths } from "./services/fase_01.js";
 
 export { findCategoryById } from "./services/findCategoryById.js";
 

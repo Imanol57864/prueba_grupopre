@@ -1,18 +1,32 @@
+/* getActiveLeafPaths */
+
+// result -> ("Electrónica/Accesorios", "Electrónica/Celulares", "Electrónica/Computadoras/Laptops")
+
 export function getActiveLeafPaths(structure) {
+
+  // hard json object validation for starting structure
   if (!structure || typeof structure !== "object") {
     return [];
   }
 
+  // hard array validation for roots
   const roots = Array.isArray(structure)
     ? structure
     : [structure];
 
+  // result
   const paths = [];
+
   const stack = roots.map(node => ({
     node,
     path: [],
     ancestors: new WeakSet()
   })).reverse();
+
+  // gather paths
+  for (let item in stack) {
+    console.log("hi!", item)
+  }
 
   while (stack.length > 0) {
     const current = stack.pop();

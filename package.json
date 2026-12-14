@@ -9,5 +9,12 @@
   },
   "engines": {
     "node": ">=20"
-  }
+  },
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "author": "",
+  "license": "ISC",
+  "keywords": []
 }

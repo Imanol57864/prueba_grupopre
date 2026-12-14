@@ -2,6 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
+// main functions file
 import { analyzeTree } from "../src/index.js";
 
 test("detecta IDs duplicados y nodos nulos", () => {
